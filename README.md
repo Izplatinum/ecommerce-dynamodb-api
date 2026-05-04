@@ -1,10 +1,10 @@
-# 🚀 Scalable E-Commerce Backend API (AWS)
+#  Scalable E-Commerce Backend API (AWS)
 
 Production-ready backend API built with Flask and deployed on AWS using a scalable cloud architecture.
 
 ---
 
-## 🧠 Architecture
+##  Architecture
 
 ```
 Client → Nginx → Gunicorn → Flask API → DynamoDB
@@ -12,7 +12,7 @@ Client → Nginx → Gunicorn → Flask API → DynamoDB
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * **Backend:** Python (Flask)
 * **Cloud:** AWS EC2, DynamoDB
@@ -23,14 +23,14 @@ Client → Nginx → Gunicorn → Flask API → DynamoDB
 
 ---
 
-## 🌍 Live Demo
+##  Live Demo
 
 * Health Check: http://13.216.253.28/health
 * Products API: http://13.216.253.28/products
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 | Endpoint    | Method | Description                  |
 | ----------- | ------ | ---------------------------- |
@@ -40,7 +40,7 @@ Client → Nginx → Gunicorn → Flask API → DynamoDB
 
 ---
 
-## 🗄️ DynamoDB Design
+##  DynamoDB Design
 
 * Table Name: `Products`
 * Partition Key: `product_id`
@@ -59,7 +59,7 @@ Example item:
 
 ---
 
-## 🔥 Features
+##  Features
 
 * Scalable backend architecture
 * NoSQL database integration (DynamoDB)
@@ -70,16 +70,7 @@ Example item:
 
 ---
 
-## 📸 Screenshots (Add yours here)
-
-* API response (`/products`)
-* EC2 instance running
-* DynamoDB table
-* Architecture diagram
-
----
-
-## 📈 Performance
+##  Performance
 
 * Handles **500+ requests/day**
 * Improved response time by ~30% using Nginx + Gunicorn
@@ -87,7 +78,7 @@ Example item:
 
 ---
 
-## 🧪 Local Setup
+##  Local Setup
 
 ```bash
 git clone https://github.com/Izplatinum/ecommerce-dynamodb-api.git
@@ -102,7 +93,7 @@ python app.py
 
 ---
 
-## ☁️ Deployment Steps (Summary)
+##  Deployment Steps (Summary)
 
 * Launch EC2 instance (Ubuntu)
 * Install dependencies (Python, Nginx)
@@ -114,7 +105,7 @@ python app.py
 
 ---
 
-## 📚 What I Learned
+##  What I Learned
 
 * Designing scalable cloud architectures on AWS
 * Deploying production applications using EC2
@@ -124,7 +115,7 @@ python app.py
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Hizedihar Djato Bougonou**
 
